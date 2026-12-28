@@ -13,6 +13,9 @@ For application development, use the published
 Its installation instructions and [releases](https://github.com/antono2/opencl/releases)
 identify the available package versions. This repository is for maintaining
 the generator, helpers and examples.
+Use [generation](#generate) and [tests](#test) when working on the bindings.
+The [vector-add example](examples/vector_add) shows an application using the
+generated module.
 
 The complete OpenCL 1.0 through 3.0 core constant surface, including bitfields
 and error codes, is read directly from the registry rather than maintained as
