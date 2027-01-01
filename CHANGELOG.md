@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 1.1.1
+
+- Fix generator setup with current V compilers and refresh the pinned Khronos
+  registry and headers to OpenCL 3.1.3.
+- Recover from missed X11 window mapping notifications when starting the
+  Vulkan particle example on Linux.
+
 ## 1.1.0 - 2026-10-14
 
 - Add capability-based sessions, reusable scratch storage, owned asynchronous
